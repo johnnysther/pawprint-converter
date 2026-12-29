@@ -14,8 +14,8 @@
 
 ## 내려받기
 
-- [설치 파일](../../releases/latest/download/PawprintConverter_setup.exe) (66MB)
-- [설치 없이 쓰는 ZIP](../../releases/latest/download/PawprintConverter_portable.zip) (94MB): 압축을 모두 푼 뒤 폴더 안에 있는 `요랑이컨버터.exe`를 실행하세요.
+- [설치 파일](../../releases/latest/download/PawprintConverter_setup.exe) (69MB)
+- [설치 없이 쓰는 ZIP](../../releases/latest/download/PawprintConverter_portable.zip) (99MB): 압축을 모두 푼 뒤 폴더 안에 있는 `요랑이컨버터.exe`를 실행하세요.
 
 64비트 윈도우 11과 윈도우 10(버전 1809 이상)에서 쓸 수 있습니다. 지금까지는 윈도우 11에서만 테스트했습니다.
 
@@ -60,6 +60,10 @@
 
 ![이미지 압축하기](docs/images/image.png)
 
+### PDF를 이미지로, 이미지를 PDF로
+
+PDF를 열어 각 페이지를 이미지로 저장하거나, 사진 여러 장을 PDF 하나로 합칠 수 있습니다. JPG 사진은 되도록 다시 압축하지 않고 원본 화질 그대로 PDF에 넣습니다. PDF 편집이나 Word 변환은 지원하지 않습니다.
+
 ### 그 밖의 기능
 
 - MP4, MOV, MKV, WebM, AVI 사이의 형식 변환
@@ -78,4 +82,4 @@
 
 개인과 회사 모두 무료로 쓸 수 있고, 받은 파일을 그대로 다른 사람에게 나눠 줘도 됩니다. 프로그램을 판매하거나 수정해서 배포할 수는 없습니다. 소스 코드는 공개하지 않습니다. 자세한 내용은 [사용 조건 전문](LICENSE.txt)에 있습니다.
 
-파일을 변환할 때는 [FFmpeg](https://ffmpeg.org)(GPL 3.0)를 별도 프로그램으로 실행합니다. [PySide6](https://doc.qt.io/qtforpython-6/)(LGPL 3.0), [Pillow](https://python-pillow.org), [libheif](https://github.com/strukturag/libheif), [Pretendard](https://github.com/orioncactus/pretendard)도 함께 사용합니다.
+파일을 변환할 때는 [FFmpeg](https://ffmpeg.org)(GPL 3.0)를 별도 프로그램으로 실행합니다. [PySide6](https://doc.qt.io/qtforpython-6/)(LGPL 3.0), [Pillow](https://python-pillow.org), [libheif](https://github.com/strukturag/libheif), [PDFium](https://pdfium.googlesource.com/pdfium/), [Pretendard](https://github.com/orioncactus/pretendard)도 함께 사용합니다.

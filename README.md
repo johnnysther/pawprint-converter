@@ -18,8 +18,8 @@ I built this after exporting the same GIF over and over to get it under an uploa
 
 | | |
 |---|---|
-| [**PawprintConverter_setup.exe**](../../releases/latest/download/PawprintConverter_setup.exe) | Installer, 66 MB |
-| [**PawprintConverter_portable.zip**](../../releases/latest/download/PawprintConverter_portable.zip) | Portable, 94 MB. Unzip and run `요랑이컨버터.exe` |
+| [**PawprintConverter_setup.exe**](../../releases/latest/download/PawprintConverter_setup.exe) | Installer, 69 MB |
+| [**PawprintConverter_portable.zip**](../../releases/latest/download/PawprintConverter_portable.zip) | Portable, 99 MB. Unzip and run `요랑이컨버터.exe` |
 
 Requires 64-bit Windows 10 (1809+) or Windows 11. Only tested on Windows 11 so far.
 
@@ -64,6 +64,10 @@ Change the quality and see what it does to the picture right away, then apply it
 
 ![Image compression](docs/images/image.png)
 
+### PDF
+
+Save PDF pages as images, or combine photos into one PDF. JPGs go in without being recompressed whenever possible. For anything else, you'll want a real PDF editor.
+
 ### Other features
 
 - Convert between MP4, MOV, MKV, WebM, and AVI
@@ -82,4 +86,4 @@ This is a one-person project, so I can't always reply right away.
 
 Freeware. You can use it anywhere, including at work, and share the original files. You can't sell it or redistribute modified versions. The source isn't public. [Details](LICENSE.txt).
 
-Pawprint runs [FFmpeg](https://ffmpeg.org) (GPL 3.0) as a separate program to convert files. It also uses [PySide6](https://doc.qt.io/qtforpython-6/) (LGPL 3.0), [Pillow](https://python-pillow.org), [libheif](https://github.com/strukturag/libheif), and [Pretendard](https://github.com/orioncactus/pretendard).
+Pawprint runs [FFmpeg](https://ffmpeg.org) (GPL 3.0) as a separate program to convert files. It also uses [PySide6](https://doc.qt.io/qtforpython-6/) (LGPL 3.0), [Pillow](https://python-pillow.org), [libheif](https://github.com/strukturag/libheif), [PDFium](https://pdfium.googlesource.com/pdfium/), and [Pretendard](https://github.com/orioncactus/pretendard).

@@ -18,8 +18,8 @@
 
 | | |
 |---|---|
-| [**PawprintConverter_setup.exe**](../../releases/latest/download/PawprintConverter_setup.exe) | インストーラー（66MB） |
-| [**PawprintConverter_portable.zip**](../../releases/latest/download/PawprintConverter_portable.zip) | ポータブル版（94MB）。展開して `요랑이컨버터.exe` を実行 |
+| [**PawprintConverter_setup.exe**](../../releases/latest/download/PawprintConverter_setup.exe) | インストーラー（69MB） |
+| [**PawprintConverter_portable.zip**](../../releases/latest/download/PawprintConverter_portable.zip) | ポータブル版（99MB）。展開して `요랑이컨버터.exe` を実行 |
 
 Windows 10（1809 以降）と Windows 11 に対応しています（どちらも 64 ビット版）。動作確認は Windows 11 のみです。
 
@@ -64,6 +64,10 @@ Windows 10（1809 以降）と Windows 11 に対応しています（どちら�
 
 ![画像の圧縮](docs/images/image.png)
 
+### PDF
+
+PDF のページを画像として保存したり、複数の写真を 1 つの PDF にまとめたりできます。JPG は可能な限り再圧縮せずに PDF に埋め込みます。PDF の編集機能はありません。
+
 ### そのほか
 
 - MP4、MOV、MKV、WebM、AVI の相互変換
@@ -82,4 +86,4 @@ Windows 10（1809 以降）と Windows 11 に対応しています（どちら�
 
 フリーウェアです。会社でも無料で使えます。元のファイルのままなら再配布できます。販売や改変版の配布はご遠慮ください。ソースコードは公開していません。詳しくは[利用条件](LICENSE.txt)をご覧ください。
 
-変換時は [FFmpeg](https://ffmpeg.org)（GPL 3.0）を外部プログラムとして実行します。ほかに [PySide6](https://doc.qt.io/qtforpython-6/)（LGPL 3.0）、[Pillow](https://python-pillow.org)、[libheif](https://github.com/strukturag/libheif)、[Pretendard](https://github.com/orioncactus/pretendard) を使用しています。
+変換時は [FFmpeg](https://ffmpeg.org)（GPL 3.0）を外部プログラムとして実行します。ほかに [PySide6](https://doc.qt.io/qtforpython-6/)（LGPL 3.0）、[Pillow](https://python-pillow.org)、[libheif](https://github.com/strukturag/libheif)、[PDFium](https://pdfium.googlesource.com/pdfium/)、[Pretendard](https://github.com/orioncactus/pretendard) を使用しています。
