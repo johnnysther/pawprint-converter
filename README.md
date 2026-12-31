@@ -50,7 +50,7 @@ The preview shows where the like button and caption appear so you can keep faces
 
 ### Trim by frame
 
-Zoom in on the timeline and step through it one frame at a time, or type in the start and end if you already know them. Audio works the same way, with a waveform to go by.
+Zoom in on the timeline and step through it one frame at a time, or type in the start and end if you already know them. Audio works the same way, with a waveform to go by. If you keep the original format, MP3, M4A, and Opus files are cut without re-encoding, so it only takes a moment and the quality stays the same.
 
 ![Audio trimming](docs/images/audio.png)
 
